@@ -1,6 +1,6 @@
 """A modern Sphinx documentation theme."""
 
-__version__ = "0.13.2"
+__version__ = "0.14.0"
 
 from os import environ
 from pathlib import Path

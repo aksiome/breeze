@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 <!-- version list -->
 
+## v0.14.0 (2026-12-02)
+
+### ✨ Features
+
+- Sidebar scroll memory, httpdomain, table and search improvements
+  ([`a0c5b39`](https://github.com/aksiome/breeze/commit/a0c5b39dd62edf8f9eafe9533f981e4e4f5b0c46))
+
 ## v0.13.2 (2026-03-22)
 
 ### 🪲 Bug fixes
