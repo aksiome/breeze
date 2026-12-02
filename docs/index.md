@@ -38,45 +38,51 @@ A breath of fresh air for your Sphinx documentation
 :::
 ::::
 
-::::{grid} 1 2 3 3
+:::::{grid} 1 2 3 3
 :gutter: 3
 
-:::{grid-item-card}
+::::{grid-item-card}
+:::{card-header}
 ✨ Modern design
-^^^
+:::
 Deliver clean, contemporary styling that makes your documentation look sleek and approachable 
-:::
-
-:::{grid-item-card}
-📱 Responsive layouts
-^^^ 
-Adapts seamlessly to any device, keeping your content readable and easy to navigate
-:::
-
-:::{grid-item-card}
-🌗 Light & dark mode
-^^^
-Let readers switch between light and dark viewing modes effortlessly
-:::
-
-:::{grid-item-card}
-🎨 Customizable styles
-^^^
-Adjust colors and styles using CSS variables to fit your project or brand
-:::
-
-:::{grid-item-card}
-🧩 Flexible layouts
-^^^
-Choose from multiple page arrangements to present your content your way
-:::
-
-:::{grid-item-card}
-🌐 Made for scale
-^^^
-Scales smoothly for large documentation sets with intuitive navigation
-:::
 ::::
+
+::::{grid-item-card}
+:::{card-header}
+📱 Responsive layouts
+:::
+Adapts seamlessly to any device, keeping your content readable and easy to navigate
+::::
+
+::::{grid-item-card}
+:::{card-header}
+🌗 Light & dark mode
+:::
+Let readers switch between light and dark viewing modes effortlessly
+::::
+
+::::{grid-item-card}
+:::{card-header}
+🎨 Customizable styles
+:::
+Adjust colors and styles using CSS variables to fit your project or brand
+::::
+
+::::{grid-item-card}
+:::{card-header}
+🧩 Flexible layouts
+:::
+Choose from multiple page arrangements to present your content your way
+::::
+
+::::{grid-item-card}
+:::{card-header}
+🌐 Made for scale
+:::
+Scales smoothly for large documentation sets with intuitive navigation
+::::
+:::::
 
 ## 💡 Why Breeze?
 

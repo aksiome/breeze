@@ -35,4 +35,11 @@
   ul {
     right: -1rem;
   }
+
+  @media (width <= 36rem) {
+    button {
+      padding: .625rem;
+      margin: -.625rem;
+    }
+  }
 }

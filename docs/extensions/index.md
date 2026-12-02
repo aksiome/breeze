@@ -27,6 +27,7 @@ sphinx-docsearch
 sphinx-gallery/index
 sphinx-togglebutton
 sphinx-treeview
+sphinxcontrib-httpdomain
 sphinxcontrib-mermaid
 sphinxcontrib-video
 sphinxcontrib-youtube

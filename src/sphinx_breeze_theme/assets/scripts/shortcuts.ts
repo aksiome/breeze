@@ -1,6 +1,7 @@
 document.addEventListener("keydown", e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
-    const link = document.querySelector<HTMLAnchorElement>(".bz-search-button a");
+    // Only our own trigger: DocSearch replaces it and handles Ctrl+K itself.
+    const link = document.querySelector<HTMLElement>(".bz-search-trigger");
     if (link) {
       e.preventDefault();
       link.click();

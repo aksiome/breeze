@@ -60,12 +60,19 @@
 @media (width <= 36rem) {
   .bz-header-main {
     --bz-surface: var(--bz-header-background-color-variant);
+    --bz-search-button-font-size: 1.0625rem;
+    --bz-lang-switcher-font-size: 1.0625rem;
 
     gap: 1rem;
     padding: 1rem;
     height: auto;
     flex-direction: column;
     border-bottom: 1px solid var(--bz-header-border-color);
+
+    .bz-header-start {
+      max-width: 100%;
+      min-width: 0;
+    }
 
     .bz-header-start .bz-sidebar-primary-toggle {
       display: none;

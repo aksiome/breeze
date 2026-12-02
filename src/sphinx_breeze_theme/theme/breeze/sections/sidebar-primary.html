@@ -8,4 +8,11 @@
 <aside class="bz-sidebar-primary" data-drawer="bz-sidebar-primary">
   {{ sidebar_content }}
 </aside>
+{#- Restore the scroll position before first paint to avoid a visible jump -#}
+<script data-cfasync="false">(function(){
+  const s = document.querySelector(".bz-sidebar-primary");
+  const y = sessionStorage.getItem("breeze-sidebar-scroll");
+  if (s && y) s.scrollTop = +y;
+})();
+</script>
 {%- endif -%}

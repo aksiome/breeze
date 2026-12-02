@@ -2,7 +2,7 @@ import { defineComponent } from "../component";
 
 
 defineComponent(".bz-search-button", el => {
-  const link = el.querySelector("a");
+  const link = el.querySelector<HTMLElement>(".bz-search-trigger");
   if (!link) return;
 
   const handleClick = (e: MouseEvent) => {

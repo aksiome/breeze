@@ -21,8 +21,25 @@ Each tuple contains:
 | Index | Description |
 |-------|-------------|
 | 0 | Display name shown in dropdown |
-| 1 | URL pattern with `%s` placeholder for current page path |
+| 1 | URL pattern with `%s` placeholder for current page path, or `None` if not available yet |
 | 2 | Language code (matches Sphinx `language` setting) |
+
+## Unavailable translations
+
+To list a language that isn't published yet, set its URL pattern to `None`. It's shown greyed out in the dropdown and isn't clickable, so readers never land on a missing page. Screen readers announce it as not available yet:
+
+```python
+html_context = {
+    "languages": [
+        ("English", "/en/latest/%s/", "en"),
+        ("Français", None, "fr"),  # coming soon
+    ],
+}
+```
+
+```{note}
+This documentation is only available in English. The other languages in the switcher at the top of the page are disabled to show this feature.
+```
 
 ## URL pattern
 

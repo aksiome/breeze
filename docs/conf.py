@@ -40,6 +40,7 @@ extensions = [
     "sphinx_sitemap",
     "sphinx_togglebutton",
     "sphinx_treeview",
+    "sphinxcontrib.httpdomain",
     "sphinxcontrib.jquery",
     "sphinxcontrib.mermaid",
     "sphinxcontrib.video",
@@ -55,6 +56,8 @@ exclude_patterns = [
 nbsphinx_requirejs_path = ""
 nbsphinx_custom_formats = {".cipynb": ["nbformat.reads", {"as_version": 4}]}
 jupyter_sphinx_require_url = ""
+sd_card_legacy_separators = False
+click_extra_enable_exec_directives = True
 
 # -- Options for Markdown files ----------------------------------------------
 # https://myst-parser.readthedocs.io/en/latest/sphinx/reference.html
@@ -139,7 +142,8 @@ html_context = {
     "version_switcher_url": "https://raw.githubusercontent.com/aksiome/breeze/refs/heads/main/docs/_static/switcher.json",
     "languages": [
         ("English", f"/en/{version_id}/%s/", "en"),
-        ("Français", f"/fr/{version_id}/%s/", "fr"),
-        ("中文", f"/zh/{version_id}/%s/", "zh"),
+        # Demo only: these translations don't exist yet, so they're shown disabled.
+        ("Français", None, "fr"),
+        ("中文", None, "zh"),
     ],
 }

@@ -85,6 +85,59 @@ table.docutils th {
   font-weight: 550;
 }
 
+/* Vertical headers: stub columns (`:stub-columns:`) styled like the header row */
+table.docutils tbody th.stub {
+  color: var(--bz-table-head-color);
+  background-color: var(--bz-table-head-background-color);
+}
+
+table.docutils th.stub:not(:has(+ th.stub)) {
+  border-right: 3px solid color-mix(in oklab, var(--bz-table-accent-color) 25%, transparent);
+
+  + :is(th, td) {
+    border-left: none;
+  }
+}
+
+/* Shrink-to-fit wrapper for aligned (`:align:`) and rotated-header tables */
+div.container.table:is(.rotated-headers, :has(> table:is(.align-left, .align-center, .align-right))) {
+  width: fit-content;
+  max-width: 100%;
+}
+
+div.container.table:has(> table.align-center) {
+  margin-inline: auto;
+}
+
+div.container.table:has(> table.align-right) {
+  margin-left: auto;
+}
+
+/* Rotated column headers for compact matrices: `:class: rotated-headers` */
+
+table.docutils.rotated-headers {
+  thead th {
+    vertical-align: bottom;
+  }
+
+  thead th:not(.stub) {
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+    padding: .625rem .4rem;
+
+    > * {
+      /* Block margins turn horizontal in vertical writing mode */
+      margin: 0;
+      transform: rotate(180deg);
+    }
+  }
+
+  tbody td {
+    text-align: center;
+    vertical-align: middle;
+  }
+}
+
 table.docutils tbody tr {
   color: var(--bz-table-odd-color);
   font-size: var(--bz-table-font-size);

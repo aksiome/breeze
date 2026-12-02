@@ -74,7 +74,7 @@ def _on_html_page_context(
     context["replace_emoji"] = replace_emoji
 
     # Strip emojis from title unless explicitly enabled
-    if context.get("title") and context.get("theme_emojis_title", "").lower() != "true":
+    if context.get("title") and str(context.get("theme_emojis_title", "")).lower() != "true":
         context["title"] = replace_emoji(context["title"]).strip()
 
     _fix_dirhtml_canonical_url(app, pagename, context)

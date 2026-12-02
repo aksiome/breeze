@@ -8,17 +8,33 @@ Sphinx extension that demonstrates the usage of your click CLI in your documenta
 ## Example
 
 ```{click:source}
-from click_extra import echo, command, option, style
+:emphasize-lines: 1
+import click_extra as click
 
-@command
-@option("--name", prompt="Your name", help="The person to greet.")
-def hello_world(name):
-    """Simple program that greets NAME."""
-    echo(f"Hello, {style(name, fg='red')}!")
+@click.command
+@click.option("--count", default=1, help="Number of greetings.")
+@click.option("--name", prompt="Your name", help="The person to greet.")
+def hello(count, name):
+    """Simple program that greets NAME for a total of COUNT times."""
+    for _ in range(count):
+        click.echo(f"Hello, {name}!")
 ```
 
 ```{click:run}
-invoke(hello_world, args=["--help"])
+:screenshot: hello-click-extra-screen
+:mirror:
+from textwrap import dedent
+result = invoke(hello, args=["--help"])
+assert result.output.startswith(dedent("""\
+    \x1b[94m\x1b[4mUsage:\x1b[0m \x1b[97m\x1b[1mhello\x1b[0m \x1b[36m\x1b[2m\x1b[3m[OPTIONS]\x1b[0m
+
+      Simple program that greets NAME for a total of COUNT times.
+
+    \x1b[94m\x1b[4mOptions:\x1b[0m
+      \x1b[36m\x1b[1m--count\x1b[0m \x1b[36m\x1b[2m\x1b[3mINTEGER\x1b[0m              Number of greetings.  \x1b[2m[\x1b[0m\x1b[2mdefault: \x1b[0m\x1b[32m\x1b[2m\x1b[3m1\x1b[0m\x1b[2m]\x1b[0m
+      \x1b[36m\x1b[1m--name\x1b[0m \x1b[36m\x1b[2m\x1b[3mTEXT\x1b[0m                  The person to greet.
+    """
+))
 ```
 
 ```{code-block} ansi-shell-session

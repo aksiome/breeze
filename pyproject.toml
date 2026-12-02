@@ -8,10 +8,10 @@ description = "A clean and modern Sphinx theme with polished API docs."
 authors = [{ name = "Aksiome", email = "54895777+aksiome@users.noreply.github.com" }]
 dynamic = ["version"]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MPL-2.0" }
 dependencies = [
-  "sphinx>=8.0",
+  "sphinx>=9.2.0",
   "sphinxext-opengraph[social-cards]",
   "beautifulsoup4",
   "docutils",
@@ -36,7 +36,6 @@ classifiers = [
   "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
@@ -54,25 +53,26 @@ Issues = "https://github.com/aksiome/breeze/issues"
 
 [dependency-groups]
 docs = [
-  "click-extra[sphinx]>=7.8.0",
+  "click-extra[sphinx]>=10.4.0",
   "jupyter-sphinx>=0.5.3",
-  "myst-nb>=1.4.0; python_version >= '3.11'",
-  "myst-parser>=5.0.0; python_version >= '3.11'",
+  "myst-nb>=1.4.0",
+  "myst-parser>=5.2.0",
   "nbsphinx>=0.9.8",
-  "pandas>=3.0.1; python_version >= '3.11'",
+  "pandas>=3.1.2",
   "sphinx-click>=6.2.0",
   "sphinx-contributors>=0.3.0",
   "sphinx-copybutton>=0.5.2",
   "sphinx-datatables>=1.0.0",
-  "sphinx-design>=0.7.0; python_version >= '3.11'",
-  "sphinx-docsearch>=0.3.0",
-  "sphinx-gallery>=0.20.0",
-  "sphinx-sitemap>=2.9.0",
-  "sphinx-togglebutton>=0.4.4",
-  "sphinx-treeview>=1.1.1; python_version >= '3.11'",
-  "sphinxcontrib-mermaid>=2.0.1",
+  "sphinx-design>=0.8.0",
+  "sphinx-docsearch>=0.3.2",
+  "sphinx-gallery>=0.22.1",
+  "sphinx-sitemap>=2.9.1",
+  "sphinx-togglebutton>=0.4.5",
+  "sphinx-treeview>=1.1.1",
+  "sphinxcontrib-httpdomain>=2.2.1",
+  "sphinxcontrib-mermaid>=2.1.1",
   "sphinxcontrib-video>=0.4.2",
-  "sphinxcontrib-youtube>=1.4.1",
+  "sphinxcontrib-youtube>=1.5.0",
 ]
 
 [project.entry-points]

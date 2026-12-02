@@ -53,6 +53,12 @@
     padding-inline: 0;
   }
 
+  /* Bigger tap area on phones, without moving the icon */
+  @media (width <= 36rem) {
+    padding: .625rem;
+    margin: -.625rem;
+  }
+
   @media (width > 48rem) {
     padding-block: .2rem;
     padding-inline: .6rem;

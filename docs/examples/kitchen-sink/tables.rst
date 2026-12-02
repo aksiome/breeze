@@ -145,3 +145,57 @@ List Tables
 
            This is a long caption for a figure. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
            Donec porttitor dolor in odio posuere, vitae ornare libero mattis. In lobortis justo vestibulum nibh aliquet, non.
+
+Rotated Headers
+---------------
+
+Add the ``rotated-headers`` class to a table to turn its column headers vertical.
+This keeps wide comparison tables compact. Combine it with ``:stub-columns:`` for
+a header column on the left. Use ``:align: center`` to center the table.
+
+.. list-table:: Example support matrix with rotated headers.
+    :header-rows: 1
+    :stub-columns: 1
+    :class: rotated-headers
+    :align: center
+
+    * - Component
+      - Linux
+      - macOS
+      - Windows
+      - FreeBSD
+      - Android
+      - iOS
+      - WebAssembly
+    * - Core library
+      - ✅
+      - ✅
+      - ✅
+      - ✅
+      - ✅
+      - ✅
+      - ✅
+    * - Command-line tool
+      - ✅
+      - ✅
+      - ✅
+      - ✅
+      - ❌
+      - ❌
+      - ❌
+    * - Desktop app
+      - ✅
+      - ✅
+      - ✅
+      - ❌
+      - ❌
+      - ❌
+      - ❌
+    * - GPU acceleration
+      - ✅
+      - ✅
+      - ✅
+      - ❌
+      - ✅
+      - ✅
+      - ❌

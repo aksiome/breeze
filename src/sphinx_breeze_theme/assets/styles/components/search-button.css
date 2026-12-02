@@ -1,8 +1,11 @@
 .bz-search-button {
   position: relative;
 
-  a {
+  .bz-search-trigger {
     display: flex;
+    cursor: pointer;
+    background: none;
+    font: inherit;
     align-items: center;
     text-decoration: none;
     gap: 0.35rem;
@@ -43,8 +46,15 @@
     opacity: 0.65;
   }
 
+  @media (width <= 36rem) {
+    .bz-search-trigger {
+      padding: .625rem;
+      margin: -.625rem;
+    }
+  }
+
   @media (width > 48rem) {
-    a {
+    .bz-search-trigger {
       border-width: 1px;
       background-color: var(--bz-search-button-background-color);
       transition: border-color var(--bz-transition-fast) var(--bz-transition-ease);

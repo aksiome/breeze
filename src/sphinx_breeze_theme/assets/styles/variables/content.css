@@ -332,6 +332,15 @@
   --bz-sig-table-head-font-size: var(--bz-size-xs);
   --bz-sig-table-head-font-family: inherit;
 
+  --bz-http-get-color: var(--bz-color-green);
+  --bz-http-post-color: var(--bz-color-blue);
+  --bz-http-put-color: var(--bz-color-orange);
+  --bz-http-patch-color: var(--bz-color-yellow);
+  --bz-http-delete-color: var(--bz-color-red);
+  --bz-http-head-color: var(--bz-color-purple);
+  --bz-http-options-color: var(--bz-color-cyan);
+  --bz-http-other-color: var(--bz-color-gray);
+
   --bz-table-accent-color: var(--bz-color-primary);
   --bz-table-border-color: var(--bz-color-outline);
   --bz-table-caption-color: var(--bz-color-muted);

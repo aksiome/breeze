@@ -15,4 +15,18 @@
   &:hover {
     color: var(--bz-header-brand-color-hover);
   }
+
+  @media (width <= 36rem) {
+    min-width: 0;
+
+    > img {
+      flex-shrink: 0;
+    }
+
+    > span {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
 }

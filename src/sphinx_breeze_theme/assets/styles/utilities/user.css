@@ -18,6 +18,11 @@
   text-align: center;
 }
 
+/* `:align:` positions a table, it shouldn't realign its cells */
+table:is(.align-left, .align-center, .align-right) {
+  text-align: left;
+}
+
 img.align-center,
 figure.align-center,
 object.align-center,

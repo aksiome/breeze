@@ -1,6 +1,13 @@
+{#- Without a search page (e.g. sphinx-docsearch), render a button instead of a dead link. -#}
+{%- set tag = "a" if hasdoc("search") else "button" -%}
 <div id="docsearch" class="bz-search-button">
-  <a
+  <{{ tag }}
+    class="bz-search-trigger"
+    {% if tag == "a" -%}
     href="{{ pathto('search') }}{% if pagename != 'search' %}#{% endif %}q"
+    {%- else -%}
+    type="button"
+    {%- endif %}
     aria-label="{{ _('Search the docs') }}"
     data-tooltip="{{ _('Search the docs') }}"
   >
@@ -19,5 +26,5 @@
     </svg>
     <span>{{ _('Search') }}</span>
     <kbd>Ctrl+K</kbd>
-  </a>
+  </{{ tag }}>
 </div>

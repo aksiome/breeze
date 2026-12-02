@@ -21,6 +21,21 @@
     color: var(--bz-dropdown-color-active);
   }
 
+  li .disabled {
+    cursor: not-allowed;
+    color: color-mix(in oklab, var(--bz-dropdown-color) 55%, transparent);
+
+    /* Visually hidden, still announced by screen readers */
+    small {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
   li > * {
     display: block;
     padding-block: clamp(0.25rem, 0.207rem + 0.217vw, 0.375rem);

@@ -1,0 +1,26 @@
+/* sphinxcontrib-httpdomain: color-code endpoints by HTTP method */
+dl.http {
+  --bz-http-method-color: var(--bz-http-other-color);
+  --bz-sig-accent-color: var(--bz-http-method-color);
+
+  &.get { --bz-http-method-color: var(--bz-http-get-color); }
+  &.post { --bz-http-method-color: var(--bz-http-post-color); }
+  &.put { --bz-http-method-color: var(--bz-http-put-color); }
+  &.patch { --bz-http-method-color: var(--bz-http-patch-color); }
+  &.delete { --bz-http-method-color: var(--bz-http-delete-color); }
+  &.head { --bz-http-method-color: var(--bz-http-head-color); }
+  &.options { --bz-http-method-color: var(--bz-http-options-color); }
+
+  > dt.sig > .sig-name:first-child > .pre {
+    display: inline-block;
+    min-width: 4.5em;
+    text-align: center;
+    font-size: .85em;
+    color: color-mix(in oklab, var(--bz-http-method-color) 75%, var(--bz-color-text));
+    background-color: color-mix(in oklab, var(--bz-http-method-color) 15%, transparent);
+    border: 1px solid color-mix(in oklab, var(--bz-http-method-color) 35%, transparent);
+    border-radius: calc(var(--bz-border-radius) / 2);
+    padding: 0 .35rem;
+    margin-right: .15rem;
+  }
+}

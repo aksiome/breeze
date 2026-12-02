@@ -1,3 +1,4 @@
+import re
 from typing import Any
 
 import emoji
@@ -70,10 +71,21 @@ def insert_zero_width_space(
     return str(soup)
 
 
-def wrap_emoji(text: str) -> str:
-    """Wrap emojis in a `span` container"""
+# Every emoji is non-ASCII after its first character, and the only ASCII first
+# characters are the keycap bases (#, * and 0-9). Running `emoji.analyze` on these
+# runs only, instead of on the whole HTML, gives the same output much faster.
+_EMOJI_CANDIDATE_RE = re.compile(r"[#*0-9]?[^\x00-\x7f]+")
+
+
+def _wrap_emoji_match(match: re.Match[str]) -> str:
     return "".join(
         f'<span class="bz-emoji">{token.chars}</span>'
         if isinstance(token.value, emoji.EmojiMatch) else token.chars
-        for token in emoji.analyze(text, non_emoji=True, join_emoji=True)
+        for token in emoji.analyze(match.group(), non_emoji=True, join_emoji=True)
     )
+
+
+def wrap_emoji(text: str) -> str:
+    """Wrap emojis in a `span` container"""
+    # str() first: Jinja passes Undefined (e.g. `body` on genindex).
+    return _EMOJI_CANDIDATE_RE.sub(_wrap_emoji_match, str(text))

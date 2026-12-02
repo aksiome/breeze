@@ -17,6 +17,10 @@
     &:hover {
       border-color: var(--bz-theme-switcher-border-color-hover);
     }
+
+    @media (width <= 36rem) {
+      zoom: 1.05;
+    }
   }
 
   svg {

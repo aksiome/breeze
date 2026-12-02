@@ -95,7 +95,7 @@ issue to discuss the intended usage.
 | [`page-actions.html`](components/page-actions.md) | Copy page, view source, AI integration |
 | `related-pages.html` | Previous/next page links |
 | [`repo-stats.html`](components/repo-stats.md) | Repository stars and forks |
-| `search-button.html` | Search trigger button |
+| `search-button.html` | Search trigger button (see [Search](search.md)) |
 | `sidebar-ethical-ads.html` | Read the Docs ads placeholder |
 | `sidebar-nav.html` | Main navigation tree |
 | `sidebar-toc.html` | Page table of contents |
@@ -197,7 +197,11 @@ html_theme_options = {
 
 ```{toctree}
 :hidden:
-:glob:
 
-components/*
+components/version-switcher
+components/lang-switcher
+components/external-links
+components/repo-stats
+components/edit-this-page
+components/page-actions
 ```

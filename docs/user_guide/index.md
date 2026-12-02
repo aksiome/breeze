@@ -15,6 +15,7 @@ Start with the [Quickstart](quickstart.md) guide to get up and running, then exp
 
 quickstart
 markup
+search
 accessibility
 layout
 ```

@@ -63,6 +63,7 @@
 @import "./extensions/design.css";
 @import "./extensions/docsearch.css";
 @import "./extensions/gallery.css";
+@import "./extensions/httpdomain.css";
 @import "./extensions/jupyter.css";
 @import "./extensions/mermaid.css";
 @import "./extensions/myst-nb.css";

@@ -22,6 +22,9 @@
     <li>
       {%- if language == lang[2] -%}
       <span class="current">{{ lang[0] }}</span>
+      {%- elif not lang[1] -%}
+      {#- No URL pattern: translation listed but not available yet -#}
+      <span class="disabled" aria-disabled="true">{{ lang[0] }} <small>{{ _('Not available yet') }}</small></span>
       {%- else -%}
       <a href="{{ lang_link(lang[1]) }}" role="menuitem">{{ lang[0] }}</a>
       {%- endif -%}
